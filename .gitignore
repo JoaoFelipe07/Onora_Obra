@@ -1,0 +1,48 @@
+# Environment files
+.env
+*.env.local
+backend/.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.db
+
+# Virtual environments
+.venv/
+venv/
+env/
+backend/.venv/
+backend/venv/
+frontend/.venv/
+frontend/venv/
+
+# Build & cache artifacts
+build/
+dist/
+coverage/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+frontend/build/
+frontend/dist/
+frontend/.next/
+frontend/coverage/
+frontend/node_modules/
+
+# Node artifacts
+node_modules/
+
+# Data & model artifacts
+data/
+backend/artifacts/
+
+# IDE files
+.vscode/
+.idea/
